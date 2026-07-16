@@ -17,3 +17,7 @@ dist/
 __pycache__/
 *.pyc
 .ipynb_checkpoints/
+
+# VS Code workspace settings (machine-specific interpreter paths, etc.)
+.vscode/
+
