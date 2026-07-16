@@ -9,4 +9,7 @@
 - Prefer small, single-purpose snippets over large rewrites, so each one is
   easy to evaluate and port independently.
 - Please also timestamp each entry
+- Before writing or creating any file (including new project files, not just
+  in `notebooks/`), confirm with me first — describe what you intend to write
+  and wait for my go-ahead.
 

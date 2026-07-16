@@ -21,3 +21,6 @@ __pycache__/
 # VS Code workspace settings (machine-specific interpreter paths, etc.)
 .vscode/
 
+# Claude Code: track .claude/ (e.g. skills) but not machine-local permissions
+.claude/settings.local.json
+
