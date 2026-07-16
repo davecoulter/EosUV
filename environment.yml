@@ -1,0 +1,13 @@
+name: eosuv
+channels:
+  - defaults
+dependencies:
+  - python=3.11
+  - matplotlib
+  - numpy
+  - scipy
+  - jupyter
+  - astropy
+  - ipykernel
+  - pandas
+prefix: /opt/miniconda3/envs/eosuv

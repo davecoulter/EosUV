@@ -1,0 +1,19 @@
+data/**
+!data/**/
+!data/**/.gitkeep
+
+# python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# mac
+.DS_Store
+
+# conda / pip
+*.egg-info/
+build/
+dist/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
